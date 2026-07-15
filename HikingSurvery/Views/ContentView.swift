@@ -20,6 +20,7 @@ struct ContentView: View {
                 .font(.title)
                 .padding(.top, 24)
             ScrollView{
+                ChartView(responses: responses)
                 ForEach(responses) { response in
                     
                     ResponseView(response: response)
@@ -33,7 +34,7 @@ struct ContentView: View {
                     .lineLimit(5)
                 Button("Done"){
                     guard !responseText.isEmpty else {return}
-                   saveResponse(text: responseText)
+                    saveResponse(text: responseText)
                     responseText = ""
                     textFieldIsFocused = false
                 }
