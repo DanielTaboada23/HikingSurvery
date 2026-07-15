@@ -1,10 +1,3 @@
-//
-//  Scorer.swift
-//  HikingSurvery
-//
-//  Created by Daniel Taboada  on 14/07/2026.
-//
-
 import Foundation
 import NaturalLanguage
 
