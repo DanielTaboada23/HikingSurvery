@@ -35,16 +35,6 @@
 			path = HikingSurvery;
 			sourceTree = "<group>";
 		};
-		2EB266F93006975D00268ADF /* HikingSurveryTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = HikingSurveryTests;
-			sourceTree = "<group>";
-		};
-		2EB267033006975D00268ADF /* HikingSurveryUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = HikingSurveryUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,8 +66,6 @@
 			isa = PBXGroup;
 			children = (
 				2EB266EB3006975B00268ADF /* HikingSurvery */,
-				2EB266F93006975D00268ADF /* HikingSurveryTests */,
-				2EB267033006975D00268ADF /* HikingSurveryUITests */,
 				2EB266EA3006975B00268ADF /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,9 +118,6 @@
 			dependencies = (
 				2EB266F83006975D00268ADF /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				2EB266F93006975D00268ADF /* HikingSurveryTests */,
-			);
 			name = HikingSurveryTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +137,6 @@
 			);
 			dependencies = (
 				2EB267023006975D00268ADF /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				2EB267033006975D00268ADF /* HikingSurveryUITests */,
 			);
 			name = HikingSurveryUITests;
 			packageProductDependencies = (
